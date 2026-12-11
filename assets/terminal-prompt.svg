@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="1200" height="132"
+     viewBox="0 0 1200 132" role="img" aria-labelledby="name">
+  <title id="name">suchmypin@dev:~/projects$</title>
+  <style>
+    svg {
+      color: #24292f;
+      --path-ink: #57606a;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      svg {
+        color: #e6edf3;
+        --path-ink: #9ba6b3;
+      }
+    }
+
+    .directory { fill: var(--path-ink); }
+
+    .cursor {
+      opacity: .58;
+      animation: pulse 2.8s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: .58; }
+      50% { opacity: .16; }
+    }
+
+    svg:target .cursor { animation: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; }
+    }
+  </style>
+
+  <text x="12" y="88" fill="currentColor"
+        font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"
+        font-size="63" font-weight="600">suchmypin@dev:<tspan class="directory">~/projects</tspan>$</text>
+  <rect class="cursor" x="985" y="39" width="30" height="59" rx="2" fill="currentColor"/>
+</svg>
