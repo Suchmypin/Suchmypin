@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" id="still" width="1200" height="148"
      viewBox="0 0 1200 148" role="img" aria-labelledby="name">
-  <title id="name">Zahar-Seliverstov</title>
+  <title id="name">Suchmypin</title>
   <style>
     svg {
       --ink: #20252c;
@@ -31,7 +31,7 @@
   <defs>
     <text id="wordmark" x="600" y="101" text-anchor="middle"
           font-family="Inter, system-ui, sans-serif" font-size="82"
-          font-weight="680" letter-spacing="-3.2">Zahar-Seliverstov</text>
+          font-weight="680" letter-spacing="-3.2">Suchmypin</text>
     <mask id="letters" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="148">
       <use href="#wordmark" fill="white"/>
     </mask>
