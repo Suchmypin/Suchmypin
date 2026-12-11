@@ -81,7 +81,11 @@
 
 <table>
   <tr>
-    <td width="78%" valign="middle">
+    <td colspan="2">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zahar-Seliverstov/sidebar-tabs/main/docs/panel-dark.png">
+        <img src="https://raw.githubusercontent.com/Zahar-Seliverstov/sidebar-tabs/main/docs/panel-light.png" alt="Sidebar Tabs: группы вкладок и мини-плеер в боковой панели Firefox" align="right" width="104">
+      </picture>
       <h3><a href="https://github.com/Zahar-Seliverstov/sidebar-tabs">Sidebar Tabs</a></h3>
       <p>Менеджер вкладок в боковой панели Firefox.</p>
       <ul>
@@ -92,16 +96,7 @@
       <p><code>JavaScript</code> <code>WebExtensions</code></p>
       <a href="https://github.com/Zahar-Seliverstov/sidebar-tabs/releases/latest">Последний релиз →</a>
     </td>
-    <td width="22%" align="center" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zahar-Seliverstov/sidebar-tabs/main/docs/panel-dark.png">
-        <img src="https://raw.githubusercontent.com/Zahar-Seliverstov/sidebar-tabs/main/docs/panel-light.png" alt="Sidebar Tabs: группы вкладок и мини-плеер в боковой панели Firefox" width="104">
-      </picture>
-    </td>
   </tr>
-</table>
-
-<table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Zahar-Seliverstov/sing-box-plasmoid">sing-box-plasmoid</a></h3>
