@@ -79,12 +79,53 @@
 
 ## Избранные проекты
 
-| Проект | Что внутри |
-| :--- | :--- |
-| **[Sidebar Tabs](https://github.com/Zahar-Seliverstov/sidebar-tabs)** | Боковая панель Firefox с нативными группами, управлением звуком по вкладкам и восстановлением сессии после сбоя. |
-| **[sing-box-plasmoid](https://github.com/Zahar-Seliverstov/sing-box-plasmoid)** | Виджет KDE Plasma 6 для управления sing-box из трея. Показывает статус подключения и скорость трафика. |
-| **[Claude Memory Graph](https://github.com/Zahar-Seliverstov/claude-memory-graph)** | Локальный редактор заметок Claude Code. Показывает связи между ними в виде графа в 2D или 3D. |
-| **[PvP HUD](https://github.com/Zahar-Seliverstov/pvp-hud)** | Мод на Fabric для Minecraft с индикаторами здоровья, урона и прочности брони. |
-| **[Horor on console engine](https://github.com/Zahar-Seliverstov/horor-on-console-engine)** | Консольный хоррор на C++ с псевдо-3D графикой и лабиринтами в башне. |
+<table>
+  <tr>
+    <td width="78%" valign="middle">
+      <h3><a href="https://github.com/Zahar-Seliverstov/sidebar-tabs">Sidebar Tabs</a></h3>
+      <p>Менеджер вкладок в боковой панели Firefox.</p>
+      <ul>
+        <li>Нативные группы вкладок</li>
+        <li>Мини-плеер и громкость для каждой вкладки</li>
+        <li>Автосохранение и восстановление сессии после сбоя</li>
+      </ul>
+      <p><code>JavaScript</code> <code>WebExtensions</code></p>
+      <a href="https://github.com/Zahar-Seliverstov/sidebar-tabs/releases/latest">Последний релиз →</a>
+    </td>
+    <td width="22%" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zahar-Seliverstov/sidebar-tabs/main/docs/panel-dark.png">
+        <img src="https://raw.githubusercontent.com/Zahar-Seliverstov/sidebar-tabs/main/docs/panel-light.png" alt="Sidebar Tabs: группы вкладок и мини-плеер в боковой панели Firefox" width="104">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Zahar-Seliverstov/sing-box-plasmoid">sing-box-plasmoid</a></h3>
+      <p>Виджет KDE Plasma 6. Управляет sing-box из трея и показывает статус подключения и скорость трафика.</p>
+      <code>Go</code> <code>Qt/QML</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Zahar-Seliverstov/claude-memory-graph">Claude Memory Graph</a></h3>
+      <p>Локальный редактор заметок Claude Code с графом связей в 2D и 3D.</p>
+      <code>Python</code> <code>JavaScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Zahar-Seliverstov/pvp-hud">PvP HUD</a></h3>
+      <p>Мод для Minecraft с индикаторами здоровья, урона и прочности брони.</p>
+      <code>Java</code> <code>Fabric</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Zahar-Seliverstov/horor-on-console-engine">Horor on console engine</a></h3>
+      <p>Хоррор с лабиринтами в башне и псевдо-3D графикой в терминале.</p>
+      <code>C++</code>
+    </td>
+  </tr>
+</table>
 
 [Все публичные репозитории →](https://github.com/Zahar-Seliverstov?tab=repositories)
