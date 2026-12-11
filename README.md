@@ -1,4 +1,9 @@
-# Suchmypin
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
+    <img src="./assets/profile-header-light.svg" alt="Suchmypin" width="100%">
+  </picture>
+</p>
 
 Я Захар, разработчик веб-, десктопных и мобильных приложений.
 

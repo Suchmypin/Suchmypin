@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="228" viewBox="0 0 1200 228" role="img" aria-labelledby="name">
+  <title id="name">Suchmypin</title>
+  <defs>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1198" height="226" rx="20"/>
+    </clipPath>
+    <linearGradient id="field" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#f8f8ff"/>
+      <stop offset="1" stop-color="#e3e7ff"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" x2="1" y1="1" y2="0">
+      <stop stop-color="#4f55df"/>
+      <stop offset="1" stop-color="#787aef"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#c6d0f7" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path d="M0 0h1200v228H0z" fill="url(#field)"/>
+    <path d="M876 0h324v228H648z" fill="#dde3ff"/>
+    <path d="M876 0h324v228H648z" fill="url(#grid)"/>
+    <path d="M876 0 648 228M912 0 684 228M1174 0 946 228M1210 0 982 228"
+          fill="none" stroke="#abb9eb" stroke-width="1"/>
+    <path d="M814 170h85l112-112h95l-46 46h-29L919 216h-151z"
+          fill="#b8c5fa"/>
+    <path d="M767 152h118L997 40h142l-46 46h-77L904 198H721z"
+          fill="url(#ribbon)"/>
+    <path d="M876 152h9L997 40h142l-13 13H1002L890 165H754l13-13z"
+          fill="#f2eeff" opacity=".28"/>
+    <path d="M962 153h48l41-41h108l-18 18h-82l-41 41h-74z"
+          fill="#4f55df" opacity=".48"/>
+    <path d="M1052 184h34l-22 22h-34z" fill="#787aef"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="226" rx="20" fill="none" stroke="#cdd5f6" stroke-width="2"/>
+  <rect x="70" y="169" width="63" height="5" rx="2.5" fill="#4f55df"/>
+  <text x="64" y="142" fill="#1c244b" font-family="Inter, DejaVu Sans, sans-serif"
+        font-size="94" font-weight="700" letter-spacing="-5">Suchmypin</text>
+</svg>
