@@ -1,8 +1,16 @@
 # Suchmypin
 
-Я Захар. Пишу веб-приложения, утилиты для Linux и расширения для Firefox. Ещё делаю моды для Minecraft и игровые прототипы на Three.js.
+Я Захар, разработчик веб-, десктопных и мобильных приложений.
+
+Пишу интерфейсы и API, работаю с базами данных, настраиваю сборку и развёртывание. Для мобильной разработки использую **Flutter** и **React Native с Expo**. На десктопе работаю с **Qt/QML**, **Tauri** и **Electron**, в том числе над приложениями и виджетами для Linux.
 
 ## Стек технологий
+
+**Мобильная разработка**
+
+![Flutter](https://img.shields.io/badge/Flutter-20303B?style=flat-square&logo=flutter&logoColor=77D8FF)
+![React Native](https://img.shields.io/badge/React%20Native-20303B?style=flat-square&logo=react&logoColor=77D8FF)
+![Expo / Expo Go](https://img.shields.io/badge/Expo%20%2F%20Expo%20Go-20303B?style=flat-square&logo=expo&logoColor=77D8FF)
 
 **Языки**
 
@@ -11,6 +19,7 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-20303B?style=flat-square&logo=cplusplus&logoColor=6EE7F9)
 ![Python](https://img.shields.io/badge/Python-20303B?style=flat-square&logo=python&logoColor=6EE7F9)
 ![TypeScript](https://img.shields.io/badge/TypeScript-20303B?style=flat-square&logo=typescript&logoColor=6EE7F9)
+![Dart](https://img.shields.io/badge/Dart-20303B?style=flat-square&logo=dart&logoColor=6EE7F9)
 ![JavaScript](https://img.shields.io/badge/JavaScript-20303B?style=flat-square&logo=javascript&logoColor=6EE7F9)
 ![Java](https://img.shields.io/badge/Java-20303B?style=flat-square&logo=openjdk&logoColor=6EE7F9)
 ![C#](https://img.shields.io/badge/C%23-20303B?style=flat-square&logo=dotnet&logoColor=6EE7F9)
@@ -35,12 +44,15 @@
 ![Redis](https://img.shields.io/badge/Redis-20303B?style=flat-square&logo=redis&logoColor=F3D78A)
 ![SQLite](https://img.shields.io/badge/SQLite-20303B?style=flat-square&logo=sqlite&logoColor=F3D78A)
 
-**Десктоп и игры**
+**Десктоп**
 
 ![Qt / QML](https://img.shields.io/badge/Qt%20%2F%20QML-20303B?style=flat-square&logo=qt&logoColor=A7C2FF)
 ![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-20303B?style=flat-square&logo=kde&logoColor=A7C2FF)
 ![Tauri](https://img.shields.io/badge/Tauri-20303B?style=flat-square&logo=tauri&logoColor=A7C2FF)
 ![Electron](https://img.shields.io/badge/Electron-20303B?style=flat-square&logo=electron&logoColor=A7C2FF)
+
+**Игровая разработка и графика**
+
 ![Three.js](https://img.shields.io/badge/Three.js-20303B?style=flat-square&logo=threedotjs&logoColor=A7C2FF)
 ![PixiJS](https://img.shields.io/badge/PixiJS-20303B?style=flat-square)
 ![Fabric](https://img.shields.io/badge/Fabric-20303B?style=flat-square&logo=fabric&logoColor=A7C2FF)
