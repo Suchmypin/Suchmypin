@@ -4,39 +4,26 @@
   <style>
     svg {
       --ink: #20252c;
-      --reflection: #3459a8;
-      --cycle: 5.2s;
+      --reflection: #546da8;
     }
 
     @media (prefers-color-scheme: dark) {
       svg {
         --ink: #e6edf3;
-        --reflection: #a4befb;
+        --reflection: #9cb1e8;
       }
     }
 
-    .wordmark {
-      transform-origin: 600px 82px;
-      animation: lift var(--cycle) ease-in-out infinite;
-    }
-
-    .reflection { animation: sweep var(--cycle) ease-in-out infinite; }
-
-    @keyframes lift {
-      0%, 7%, 44%, 100% { transform: translateY(0) scale(1); }
-      24% { transform: translateY(-9px) scale(1.026); }
-    }
+    .reflection { animation: sweep 7.5s ease-in-out infinite; }
 
     @keyframes sweep {
-      0%, 4% { transform: translateX(0); }
-      45%, 100% { transform: translateX(1190px); }
+      0%, 6% { transform: translateX(0); }
+      41%, 100% { transform: translateX(1140px); }
     }
 
-    svg:target .wordmark { animation: none; }
     svg:target .reflection { display: none; }
 
     @media (prefers-reduced-motion: reduce) {
-      .wordmark { animation: none; }
       .reflection { display: none; }
     }
   </style>
@@ -55,10 +42,8 @@
     </linearGradient>
   </defs>
 
-  <g class="wordmark">
-    <use href="#wordmark" fill="var(--ink)"/>
-    <g mask="url(#letters)">
-      <rect class="reflection" x="-238" y="0" width="310" height="148" fill="url(#light)"/>
-    </g>
+  <use href="#wordmark" fill="var(--ink)"/>
+  <g mask="url(#letters)">
+    <rect class="reflection" x="-185" y="0" width="225" height="148" fill="url(#light)"/>
   </g>
 </svg>
