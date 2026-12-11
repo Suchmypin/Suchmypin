@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="1200" height="148"
+     viewBox="0 0 1200 148" role="img" aria-labelledby="name">
+  <title id="name">Suchmypin</title>
+  <style>
+    svg {
+      --ink: #20252c;
+      --blue: #3d63aa;
+      --violet: #7650a1;
+      --teal: #23776f;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --ink: #e6edf3;
+        --blue: #97c5ff;
+        --violet: #c3a6f2;
+        --teal: #9edbd0;
+      }
+    }
+
+    .reflection { animation: sweep 5.8s ease-in-out infinite; }
+
+    @keyframes sweep {
+      0%, 4% { transform: translateX(0); }
+      66%, 100% { transform: translateX(1080px); }
+    }
+
+    svg:target .reflection { display: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reflection { display: none; }
+    }
+  </style>
+
+  <defs>
+    <text id="wordmark" x="600" y="101" text-anchor="middle"
+          font-family="Inter, system-ui, sans-serif" font-size="82"
+          font-weight="680" letter-spacing="-3.2">Suchmypin</text>
+    <mask id="letters" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="148">
+      <use href="#wordmark" fill="white"/>
+    </mask>
+    <linearGradient id="light" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop stop-color="var(--teal)" stop-opacity="0"/>
+      <stop offset=".23" stop-color="var(--teal)" stop-opacity=".88"/>
+      <stop offset=".5" stop-color="var(--violet)"/>
+      <stop offset=".77" stop-color="var(--blue)" stop-opacity=".88"/>
+      <stop offset="1" stop-color="var(--blue)" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <use href="#wordmark" fill="var(--ink)"/>
+  <g mask="url(#letters)">
+    <rect class="reflection" x="-182" y="0" width="480" height="148" fill="url(#light)"/>
+  </g>
+</svg>
