@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
-    <img src="./assets/profile-header-light.svg" alt="Suchmypin" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-header.svg#still">
+    <img src="./assets/profile-header.svg" alt="Suchmypin" width="100%">
   </picture>
 </p>
 

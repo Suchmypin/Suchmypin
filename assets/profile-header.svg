@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-labelledby="name">
+  <title id="name">Suchmypin</title>
+  <style>
+    svg {
+      --background: #f5f8f6;
+      --border: #cddbd4;
+      --ink: #16352c;
+      --muted: #648479;
+      --grid: #cadfd4;
+      --platform: #dcebe3;
+      --case: #1d5948;
+      --case-light: #2a7962;
+      --screen: #102e25;
+      --accent: #136c55;
+      --pixel: #a4ffbd;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --background: #111d1a;
+        --border: #354d43;
+        --ink: #edfff2;
+        --muted: #86ad9b;
+        --grid: #294239;
+        --platform: #20372f;
+        --case: #38886c;
+        --case-light: #59b894;
+        --screen: #102e25;
+        --accent: #9af4c0;
+      }
+    }
+
+    .runner { animation: hop 8s linear infinite; }
+    .eyes { animation: blink 8s step-end infinite; transform-origin: 0 120px; }
+    .cursor { animation: pulse 2s step-end infinite; }
+    @keyframes hop {
+      0%, 15%, 92%, 100% { transform: translate(0, 0); }
+      17.5%, 89.5% { transform: translate(43.75px, -29px); }
+      20%, 87% { transform: translate(87.5px, -39px); }
+      22.5%, 84.5% { transform: translate(131.25px, -29px); }
+      25%, 39%, 73%, 82% { transform: translate(175px, 0); }
+      41.5%, 70.5% { transform: translate(218.75px, -29px); }
+      44%, 68% { transform: translate(262.5px, -39px); }
+      46.5%, 65.5% { transform: translate(306.25px, -29px); }
+      49%, 63% { transform: translate(350px, 0); }
+    }
+    @keyframes blink {
+      0%, 11%, 61%, 100% { transform: scaleY(1); }
+      9%, 59% { transform: scaleY(.3); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      60% { opacity: .25; }
+    }
+    svg:target .runner,
+    svg:target .eyes,
+    svg:target .cursor { animation: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .runner, .eyes, .cursor { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect x="11" y="11" width="2" height="2" fill="var(--grid)"/>
+    </pattern>
+    <g id="platform" shape-rendering="crispEdges">
+      <path d="M-50 0h100v4h5v44h-5v4H-50v-4h-5V4h5z" fill="var(--platform)"/>
+      <path d="M-50 0h100v4H-50z" fill="var(--muted)"/>
+      <path d="M-42 0h18v4h-18z" fill="var(--accent)"/>
+    </g>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="244" rx="18" fill="var(--background)" stroke="var(--border)" stroke-width="2"/>
+  <rect x="635" y="23" width="522" height="202" fill="url(#dots)"/>
+  <path d="M54 46v-9h9m1074 0h9v9M54 200v9h9m1074 0h9v-9"
+        fill="none" stroke="var(--muted)" stroke-width="2"/>
+
+  <text x="66" y="154" fill="var(--ink)" font-family="Inter, DejaVu Sans, sans-serif"
+        font-size="94" font-weight="700" letter-spacing="-5">Suchmypin</text>
+  <path class="cursor" d="M552 138h23v10h-23z" fill="var(--accent)" shape-rendering="crispEdges"/>
+
+  <g transform="translate(735 156)">
+    <use href="#platform"/>
+    <g fill="none" stroke="var(--muted)" stroke-width="2">
+      <rect x="-18" y="14" width="36" height="25" rx="2"/>
+      <path d="M-18 21h36M-13 18h2m2 0h2m-3 9 4 4-4 4m9 0h7"/>
+    </g>
+  </g>
+  <g transform="translate(910 156)">
+    <use href="#platform"/>
+    <g fill="none" stroke="var(--muted)" stroke-width="2">
+      <rect x="-17" y="12" width="34" height="22" rx="2"/>
+      <path d="M0 34v7m-9 0H9"/>
+    </g>
+  </g>
+  <g transform="translate(1085 156)">
+    <use href="#platform"/>
+    <g fill="none" stroke="var(--muted)" stroke-width="2">
+      <rect x="-8" y="10" width="16" height="32" rx="2"/>
+      <path d="M-3 14h6m-4 24h2"/>
+    </g>
+  </g>
+
+  <g class="runner" shape-rendering="crispEdges">
+    <path d="M713 99h44v5h5v35h-5v5h-44v-5h-5v-35h5z" fill="var(--case)"/>
+    <path d="M713 99h44v5h-44zm-5 5h5v35h-5z" fill="var(--case-light)"/>
+    <path d="M716 108h38v25h-38z" fill="var(--screen)"/>
+    <path class="eyes" d="M723 116h4v8h-4zm18 0h4v8h-4z" fill="var(--pixel)"/>
+    <path d="M731 126h7v2h-7z" fill="var(--pixel)"/>
+    <path d="M743 137h4v3h-4zm6 0h4v3h-4z" fill="var(--pixel)" opacity=".65"/>
+    <path d="M717 144h7v7h6v5h-13zm29 0h7v12h-13v-5h6z" fill="var(--case-light)"/>
+  </g>
+</svg>
