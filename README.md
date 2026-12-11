@@ -1,30 +1,62 @@
-<p align="center">
-  <img src="./assets/profile-banner.webp" width="100%" alt="Suchmypin">
-</p>
+# Suchmypin
 
-<h3 align="center">Linux-утилиты · Расширения для Firefox · Игровые проекты</h3>
-
-## Обо мне
-
-Я Захар, в сети — **Suchmypin**. Делаю инструменты для повседневной работы за компьютером. В Firefox это управление вкладками и звуком, в KDE Plasma — управление подключением из трея. Ещё пишу игровые моды и экспериментирую с графикой в терминале.
+Я Захар. Пишу веб-приложения, утилиты для Linux и расширения для Firefox. Ещё делаю моды для Minecraft и игровые прототипы на Three.js.
 
 ## Стек технологий
 
-<p>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-183343?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-183343?style=flat-square&amp;logo=typescript&amp;logoColor=72B5FF">
-  <img alt="Go" src="https://img.shields.io/badge/Go-183343?style=flat-square&amp;logo=go&amp;logoColor=6EE7F9">
-  <img alt="Python" src="https://img.shields.io/badge/Python-183343?style=flat-square&amp;logo=python&amp;logoColor=FFD449">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-183343?style=flat-square&amp;logo=cplusplus&amp;logoColor=85BFFF">
-  <img alt="Java" src="https://img.shields.io/badge/Java-183343?style=flat-square&amp;logo=openjdk&amp;logoColor=F29F72">
-</p>
+**Языки**
 
-<p>
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-183343?style=flat-square&amp;logo=linux&amp;logoColor=F7C948">
-  <img alt="KDE Plasma" src="https://img.shields.io/badge/KDE%20Plasma-183343?style=flat-square&amp;logo=kde&amp;logoColor=78CFFF">
-  <img alt="Qt / QML" src="https://img.shields.io/badge/Qt%20%2F%20QML-183343?style=flat-square&amp;logo=qt&amp;logoColor=74DEA2">
-  <img alt="Firefox WebExtensions" src="https://img.shields.io/badge/Firefox%20WebExtensions-183343?style=flat-square&amp;logo=firefoxbrowser&amp;logoColor=FF974F">
-</p>
+![Rust](https://img.shields.io/badge/Rust-20303B?style=flat-square&logo=rust&logoColor=6EE7F9)
+![Go](https://img.shields.io/badge/Go-20303B?style=flat-square&logo=go&logoColor=6EE7F9)
+![C++](https://img.shields.io/badge/C%2B%2B-20303B?style=flat-square&logo=cplusplus&logoColor=6EE7F9)
+![Python](https://img.shields.io/badge/Python-20303B?style=flat-square&logo=python&logoColor=6EE7F9)
+![TypeScript](https://img.shields.io/badge/TypeScript-20303B?style=flat-square&logo=typescript&logoColor=6EE7F9)
+![JavaScript](https://img.shields.io/badge/JavaScript-20303B?style=flat-square&logo=javascript&logoColor=6EE7F9)
+![Java](https://img.shields.io/badge/Java-20303B?style=flat-square&logo=openjdk&logoColor=6EE7F9)
+![C#](https://img.shields.io/badge/C%23-20303B?style=flat-square&logo=dotnet&logoColor=6EE7F9)
+![Bash](https://img.shields.io/badge/Bash-20303B?style=flat-square&logo=gnubash&logoColor=6EE7F9)
+
+**Веб**
+
+![Vue](https://img.shields.io/badge/Vue-20303B?style=flat-square&logo=vuedotjs&logoColor=8EDBC4)
+![React](https://img.shields.io/badge/React-20303B?style=flat-square&logo=react&logoColor=8EDBC4)
+![Nuxt](https://img.shields.io/badge/Nuxt-20303B?style=flat-square&logo=nuxt&logoColor=8EDBC4)
+![Svelte](https://img.shields.io/badge/Svelte-20303B?style=flat-square&logo=svelte&logoColor=8EDBC4)
+![Vite](https://img.shields.io/badge/Vite-20303B?style=flat-square&logo=vite&logoColor=8EDBC4)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-20303B?style=flat-square&logo=tailwindcss&logoColor=8EDBC4)
+![WebExtensions](https://img.shields.io/badge/WebExtensions-20303B?style=flat-square&logo=firefoxbrowser&logoColor=8EDBC4)
+
+**Бэкенд и данные**
+
+![Node.js](https://img.shields.io/badge/Node.js-20303B?style=flat-square&logo=nodedotjs&logoColor=F3D78A)
+![Express](https://img.shields.io/badge/Express-20303B?style=flat-square&logo=express&logoColor=F3D78A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-20303B?style=flat-square&logo=postgresql&logoColor=F3D78A)
+![PostGIS](https://img.shields.io/badge/PostGIS-20303B?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-20303B?style=flat-square&logo=redis&logoColor=F3D78A)
+![SQLite](https://img.shields.io/badge/SQLite-20303B?style=flat-square&logo=sqlite&logoColor=F3D78A)
+
+**Десктоп и игры**
+
+![Qt / QML](https://img.shields.io/badge/Qt%20%2F%20QML-20303B?style=flat-square&logo=qt&logoColor=A7C2FF)
+![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-20303B?style=flat-square&logo=kde&logoColor=A7C2FF)
+![Tauri](https://img.shields.io/badge/Tauri-20303B?style=flat-square&logo=tauri&logoColor=A7C2FF)
+![Electron](https://img.shields.io/badge/Electron-20303B?style=flat-square&logo=electron&logoColor=A7C2FF)
+![Three.js](https://img.shields.io/badge/Three.js-20303B?style=flat-square&logo=threedotjs&logoColor=A7C2FF)
+![PixiJS](https://img.shields.io/badge/PixiJS-20303B?style=flat-square)
+![Fabric](https://img.shields.io/badge/Fabric-20303B?style=flat-square&logo=fabric&logoColor=A7C2FF)
+![Unity](https://img.shields.io/badge/Unity-20303B?style=flat-square&logo=unity&logoColor=A7C2FF)
+
+**Инфраструктура и инструменты**
+
+![Docker](https://img.shields.io/badge/Docker-20303B?style=flat-square&logo=docker&logoColor=C5B5FF)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-20303B?style=flat-square&logo=docker&logoColor=C5B5FF)
+![Linux](https://img.shields.io/badge/Linux-20303B?style=flat-square&logo=linux&logoColor=C5B5FF)
+![NGINX](https://img.shields.io/badge/NGINX-20303B?style=flat-square&logo=nginx&logoColor=C5B5FF)
+![Git](https://img.shields.io/badge/Git-20303B?style=flat-square&logo=git&logoColor=C5B5FF)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-20303B?style=flat-square&logo=githubactions&logoColor=C5B5FF)
+![CMake](https://img.shields.io/badge/CMake-20303B?style=flat-square&logo=cmake&logoColor=C5B5FF)
+![Gradle](https://img.shields.io/badge/Gradle-20303B?style=flat-square&logo=gradle&logoColor=C5B5FF)
+![Playwright](https://img.shields.io/badge/Playwright-20303B?style=flat-square)
 
 ## Избранные проекты
 
