@@ -88,26 +88,26 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong><a href="https://github.com/Zahar-Seliverstov/sidebar-tabs">Sidebar Tabs</a></strong><br><code>JavaScript</code> <code>WebExtensions</code></td>
+      <td><strong><a href="https://github.com/Suchmypin/sidebar-tabs">Sidebar Tabs</a></strong><br><code>JavaScript</code> <code>WebExtensions</code></td>
       <td>Боковая панель Firefox с нативными группами, управлением звуком по вкладкам и восстановлением сессии после сбоя.</td>
     </tr>
     <tr>
-      <td><strong><a href="https://github.com/Zahar-Seliverstov/sing-box-plasmoid">sing-box-plasmoid</a></strong><br><code>Go</code> <code>Qt/QML</code></td>
+      <td><strong><a href="https://github.com/Suchmypin/sing-box-plasmoid">sing-box-plasmoid</a></strong><br><code>Go</code> <code>Qt/QML</code></td>
       <td>Виджет KDE Plasma 6 для управления sing-box из трея. Показывает статус подключения и скорость трафика.</td>
     </tr>
     <tr>
-      <td><strong><a href="https://github.com/Zahar-Seliverstov/claude-memory-graph">Claude Memory Graph</a></strong><br><code>Python</code> <code>JavaScript</code></td>
+      <td><strong><a href="https://github.com/Suchmypin/claude-memory-graph">Claude Memory Graph</a></strong><br><code>Python</code> <code>JavaScript</code></td>
       <td>Локальный редактор заметок Claude Code. Показывает связи между ними в виде графа в 2D или 3D.</td>
     </tr>
     <tr>
-      <td><strong><a href="https://github.com/Zahar-Seliverstov/pvp-hud">PvP HUD</a></strong><br><code>Java</code> <code>Fabric</code></td>
+      <td><strong><a href="https://github.com/Suchmypin/pvp-hud">PvP HUD</a></strong><br><code>Java</code> <code>Fabric</code></td>
       <td>Мод на Fabric для Minecraft с индикаторами здоровья, урона и прочности брони.</td>
     </tr>
     <tr>
-      <td><strong><a href="https://github.com/Zahar-Seliverstov/horor-on-console-engine">Horor on console engine</a></strong><br><code>C++</code></td>
+      <td><strong><a href="https://github.com/Suchmypin/horor-on-console-engine">Horor on console engine</a></strong><br><code>C++</code></td>
       <td>Консольный хоррор на C++ с псевдо-3D графикой и лабиринтами в башне.</td>
     </tr>
   </tbody>
 </table>
 
-[Все публичные репозитории →](https://github.com/Zahar-Seliverstov?tab=repositories)
+[Все публичные репозитории →](https://github.com/Suchmypin?tab=repositories)
