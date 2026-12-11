@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-header.svg#still">
-    <img src="./assets/profile-header.svg" alt="Suchmypin" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-wordmark.svg#still">
+    <img src="./assets/profile-wordmark.svg" alt="Suchmypin" width="100%">
   </picture>
 </p>
 
